@@ -80,7 +80,7 @@ jobs:
           config_dir="$RUNNER_TEMP/orchestrator-production-config"
           mkdir -p "$config_dir"
           printf '%s\n' \
-            'orchestrator.artifactory.url=https://repox-internal.sonar.build/artifactory' \
+            'orchestrator.artifactory.url=https://repox.sonar.build/artifactory' \
             "orchestrator.artifactory.accessToken=$ORCHESTRATOR_ACCESS_TOKEN" > "$config_dir/orchestrator.properties"
           config_path="$config_dir/orchestrator.properties"
           if [[ "$RUNNER_OS" == Windows ]]; then
@@ -162,7 +162,7 @@ jobs:
           config_dir="$RUNNER_TEMP/orchestrator-production-config"
           mkdir -p "$config_dir"
           printf '%s\n' \
-            'orchestrator.artifactory.url=https://repox-internal.sonar.build/artifactory' \
+            'orchestrator.artifactory.url=https://repox.sonar.build/artifactory' \
             "orchestrator.artifactory.accessToken=$ORCHESTRATOR_ACCESS_TOKEN" > "$config_dir/orchestrator.properties"
           config_path="$config_dir/orchestrator.properties"
           if [[ "$RUNNER_OS" == Windows ]]; then
