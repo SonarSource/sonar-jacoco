@@ -57,8 +57,8 @@ jobs:
       sqc-integration: ${{ github.event.inputs.sqc-integration == 'true' }}
       sqs-integration: ${{ github.event.inputs.sqs-integration == 'true' }}
       branch: ${{ github.event.inputs.branch }}
-      pm-email: "geoffray.adde@sonarsource.com"
-      slack-channel: ${{ github.event.inputs.dry-run != 'true' && 'squad-corelang-releases' || '' }}
+      pm-email: "maximilian.sauer@sonarsource.com"
+      slack-channel: ${{ github.event.inputs.dry-run != 'true' && 'squad-jvm-community' || '' }}
       verbose: ${{ github.event.inputs.verbose == 'true' }}
       use-jira-sandbox: ${{ github.event.inputs.dry-run == 'true' }}
       is-draft-release: ${{ github.event.inputs.dry-run == 'true' }}
