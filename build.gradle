@@ -1,6 +1,6 @@
 plugins {
     id 'org.sonarqube' version '7.6.0.18749'
-    id 'com.jfrog.artifactory' version '6.0.5'
+    id 'com.jfrog.artifactory' version '6.0.6'
     id 'java'
     id 'jacoco'
     id 'maven-publish'
