@@ -37,7 +37,6 @@ jobs:
       - uses: SonarSource/ci-github-actions/build-gradle@v2
         id: build-step
         with:
-          repox-url: https://repox-internal.dev.sonar.build
           deploy-pull-request: true
           artifactory-reader-role: private-reader
           artifactory-deployer-role: qa-deployer
@@ -91,12 +90,10 @@ jobs:
       - name: Configure Gradle
         uses: SonarSource/ci-github-actions/config-gradle@v2
         with:
-          repox-url: https://repox-internal.dev.sonar.build
           artifactory-reader-role: private-reader
       - name: Configure Maven
         uses: SonarSource/ci-github-actions/config-maven@v2
         with:
-          repox-url: https://repox-internal.dev.sonar.build
           artifactory-reader-role: private-reader
       - name: Orchestrator Cache
         uses: ./.github/actions/orchestrator-cache
@@ -173,12 +170,10 @@ jobs:
       - name: Configure Gradle
         uses: SonarSource/ci-github-actions/config-gradle@v2
         with:
-          repox-url: https://repox-internal.dev.sonar.build
           artifactory-reader-role: private-reader
       - name: Configure Maven
         uses: SonarSource/ci-github-actions/config-maven@v2
         with:
-          repox-url: https://repox-internal.dev.sonar.build
           artifactory-reader-role: private-reader
       - name: Orchestrator Cache
         uses: ./.github/actions/orchestrator-cache
